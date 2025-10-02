@@ -1,5 +1,5 @@
 This mod adds:
-- The CMOS Camera
-- The Stand Controller
-- The Digitizer
-- The Wireless Receiver
+- [The CMOS Camera](CMOS-Camera)
+- [The Stand Controller](Stand-Controller)
+- [The Digitizer](Digitizer)
+- [The Wireless Receiver](Wireless-Receiver)
