@@ -23,4 +23,4 @@ Has the following methods:
 * `detachEvents()` Detaches from yaw/pitch events
 
 This peripheral emits: 
-* `stand_controller_rotation (string side, double yRot, double xRot)`
+* `stand_controller_rotation (string side, double yRot, double xRot)` yRot is yaw in degrees (0 south, 90 west, 180 north, 270 east), xRot is pitch in degrees (90 down, -90 up)
